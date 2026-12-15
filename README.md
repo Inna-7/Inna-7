@@ -13,3 +13,22 @@ What I work on:
 ▶️ E-commerce platforms and payment integrations
 
 ▶️ Improving existing applications and fixing technical issues
+
+Tech Stack ⚙️
+
+**Frontend:** React, Next.js, Angular, TypeScript, JavaScript
+
+**Backend:** Node.js, NestJS, Express.js, PHP, Laravel
+
+**Styling:** Material UI, Tailwind CSS, SCSS, Styled Components
+
+**Databases:** PostgreSQL, MySQL, MongoDB
+
+**Tools:** Git, Docker, Figma, Jira, Clickup, Slack, etc.
+
+**AI Tools:** Claude, Cursor
+
+⚬
+⚬
+⚬
+⚬
