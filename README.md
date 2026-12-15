@@ -5,6 +5,7 @@ I'm a Full-Stack Developer with 4+ years of experience building web applications
 What I work on:
 
 ▶️ Full-stack web applications
+
 ▶️ SaaS platforms and admin dashboards
 ▶️ REST API development and third-party integrations
 ▶️ E-commerce platforms and payment integrations
