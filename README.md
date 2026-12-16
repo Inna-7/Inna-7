@@ -28,7 +28,20 @@ Tech Stack ⚙️
 
 **AI Tools:** Claude, Cursor
 
-⚬
-⚬
-⚬
-⚬
+
+
+** What I Love Working On** ✨
+
+⚬ Creating intuitive UIs and smooth user experiences
+
+⚬ Building full-stack applications with modern JavaScript frameworks
+
+⚬ Working on challenging features and finding practical solutions
+
+⚬ Improving existing code, performance, and application structure
+
+⚬ Exploring new technologies and AI-assisted development
+
+⚬ Collaborating with teams and bringing ideas to life
+
+I'm open to interesting projects and contract opportunities 🤝
