@@ -14,6 +14,8 @@ What I work on:
 
 ▶️ Improving existing applications and fixing technical issues
 
+______________________________________________________________________________________________
+
 Tech Stack ⚙️
 
 **Frontend:** React, Next.js, Angular, TypeScript, JavaScript
@@ -28,20 +30,23 @@ Tech Stack ⚙️
 
 **AI Tools:** Claude, Cursor
 
+______________________________________________________________________________________________
 
 
 ** What I Love Working On** ✨
 
-⚬ Creating intuitive UIs and smooth user experiences
+🔸 Creating intuitive UIs and smooth user experiences
 
-⚬ Building full-stack applications with modern JavaScript frameworks
+🔸 Building full-stack applications with modern JavaScript frameworks
 
-⚬ Working on challenging features and finding practical solutions
+🔸 Working on challenging features and finding practical solutions
 
-⚬ Improving existing code, performance, and application structure
+🔸 Improving existing code, performance, and application structure
 
-⚬ Exploring new technologies and AI-assisted development
+🔸 Exploring new technologies and AI-assisted development
 
-⚬ Collaborating with teams and bringing ideas to life
+🔸 Collaborating with teams and bringing ideas to life
+
+______________________________________________________________________________________________
 
 I'm open to interesting projects and contract opportunities 🤝
