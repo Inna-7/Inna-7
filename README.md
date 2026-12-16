@@ -16,7 +16,7 @@ What I work on:
 
 ______________________________________________________________________________________________
 
-Tech Stack ⚙️
+**Tech Stack** ⚙️
 
 **Frontend:** React, Next.js, Angular, TypeScript, JavaScript
 
@@ -33,7 +33,7 @@ Tech Stack ⚙️
 ______________________________________________________________________________________________
 
 
-** What I Love Working On** ✨
+**What I Love Working On** ✨
 
 🔸 Creating intuitive UIs and smooth user experiences
 
